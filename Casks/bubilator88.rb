@@ -1,6 +1,6 @@
 cask "bubilator88" do
-  version "1.6.0"
-  sha256 "25329a019b71bbf96cca78898b4665e6980d80d14cf7e42a31b3fd4e004dd98c"
+  version "1.7.0"
+  sha256 "13c0f6df59cd39b622b0077534178b4ce83b6397295e6ee22d939ebc5eb422e5"
 
   url "https://github.com/bubio/Bubilator88/releases/download/v#{version}/Bubilator88-v#{version}.dmg"
   name "Bubilator88"
